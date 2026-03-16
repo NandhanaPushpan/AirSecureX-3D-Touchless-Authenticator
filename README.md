@@ -1,7 +1,11 @@
 # 3D-Airdraw-Authentication (Leap Motion Controller 2)
-This project epitomizes innovation - transforming biometric security into an intuitive 3D experience using LeapMotion Controller 2. AirSecureX sets a new standard for gesture-based authentication.
+## Project Overview
 
-AirSecureX: Revolutionizing Authentication with 3D Airdraw Technology
+This project demonstrates an innovative approach to biometric security by transforming authentication into an intuitive 3D gesture-based experience using the Leap Motion Controller 2.  
+AirSecureX introduces a modern method of user authentication through hand gesture recognition, aiming to enhance both security and usability.
+
+AirSecureX: An Air drew touchless 3D Authenticator 
+Revolutionizing Authentication with 3D Airdraw Technology
 
 This project demonstrates an innovative approach to securing a simple to-do list application using gesture-based authentication. By leveraging the Ultraleap Controller 2 and a trained autoencoder model, the app only unlocks if a registered 3D hand gesture is successfully recognized.
 The system uses Python, TensorFlow, OpenCV, and the Leap Motion API with a machine learning pipeline to capture, train, and verify gesture data in real-time.
@@ -87,7 +91,8 @@ To use gesture-based unlocking:
 ......................................................................................................................
 
 6. Final Notes
-   
-•	Ensure consistent hand placement and gesture positioning when capturing and authenticating gestures.
-•	If the visualizer does not appear, check if it is minimized or hidden in the taskbar.
-•	You can experiment by modifying the frame capture count, training thresholds, or even customizing gesture definitions.
+   ### Notes
+
+- Ensure consistent hand placement and gesture positioning during both gesture capture and authentication for better accuracy.
+- If the visualizer window does not appear, check whether it is minimized or hidden in the taskbar.
+- You can experiment with different configurations such as frame capture count, training thresholds, and custom gesture definitions to    improve performance.
